@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none">
+  <!-- Soil mound -->
+  <ellipse cx="32" cy="72" rx="24" ry="6" fill="#8b6b5a"/>
+  <ellipse cx="32" cy="70" rx="22" ry="5" fill="#5c3d2e"/>
+  <!-- Stem -->
+  <path d="M 32 68 Q 30 52 32 32" stroke="#4a7c59" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Lower leaves -->
+  <ellipse cx="22" cy="56" rx="8" ry="4" fill="#7ab68a" transform="rotate(-25 22 56)"/>
+  <ellipse cx="42" cy="56" rx="8" ry="4" fill="#7ab68a" transform="rotate(25 42 56)"/>
+  <line x1="22" y1="56" x2="30" y2="58" stroke="#4a7c59" stroke-width="1" stroke-linecap="round"/>
+  <line x1="42" y1="56" x2="34" y2="58" stroke="#4a7c59" stroke-width="1" stroke-linecap="round"/>
+  <!-- Upper leaves -->
+  <ellipse cx="24" cy="42" rx="7" ry="3.5" fill="#4a7c59" transform="rotate(-20 24 42)"/>
+  <ellipse cx="40" cy="42" rx="7" ry="3.5" fill="#4a7c59" transform="rotate(20 40 42)"/>
+  <line x1="24" y1="42" x2="31" y2="44" stroke="#2d5a27" stroke-width="0.8" stroke-linecap="round"/>
+  <line x1="40" y1="42" x2="33" y2="44" stroke="#2d5a27" stroke-width="0.8" stroke-linecap="round"/>
+  <!-- Top bud -->
+  <ellipse cx="32" cy="30" rx="4" ry="5" fill="#7ab68a"/>
+  <path d="M 30 28 Q 32 24 34 28" fill="#4a7c59"/>
+</svg>

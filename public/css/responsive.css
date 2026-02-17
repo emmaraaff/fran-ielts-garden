@@ -1,0 +1,133 @@
+/* === Fran's IELTS Garden - Responsive === */
+
+/* Mobile-first: base styles are for small screens (< 480px) */
+
+/* Small phones */
+@media (max-width: 359px) {
+  :root {
+    --font-size-md: 0.9375rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+  }
+
+  .garden-grid {
+    gap: var(--space-sm);
+  }
+
+  .plant-card {
+    padding: var(--space-md) var(--space-sm);
+    min-height: 140px;
+  }
+
+  .app-content {
+    padding: var(--space-sm);
+    padding-bottom: calc(var(--nav-height) + var(--safe-area-bottom) + var(--space-sm));
+  }
+}
+
+/* Standard phones (360px - 480px) */
+@media (min-width: 360px) and (max-width: 479px) {
+  .garden-grid {
+    gap: var(--space-md);
+  }
+}
+
+/* Large phones / small tablets (480px+) */
+@media (min-width: 480px) {
+  .app-content {
+    padding: var(--space-lg);
+    padding-bottom: calc(var(--nav-height) + var(--safe-area-bottom) + var(--space-lg));
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .plant-card {
+    min-height: 180px;
+  }
+}
+
+/* Tablets (768px+) */
+@media (min-width: 768px) {
+  .app-content {
+    max-width: 640px;
+    padding: var(--space-xl);
+    padding-bottom: calc(var(--nav-height) + var(--safe-area-bottom) + var(--space-xl));
+  }
+
+  .garden-grid {
+    gap: var(--space-lg);
+  }
+
+  .plant-card {
+    min-height: 200px;
+    padding: var(--space-xl);
+  }
+
+  .bottom-nav {
+    max-width: 640px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+}
+
+/* Landscape phone - single column garden */
+@media (max-height: 480px) and (orientation: landscape) {
+  .garden-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .plant-card {
+    min-height: 120px;
+    padding: var(--space-sm);
+  }
+
+  .plant-card__illustration {
+    width: 48px;
+    height: 60px;
+  }
+
+  .app-header {
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .garden-greeting {
+    padding: var(--space-sm) 0;
+  }
+
+  .garden-greeting__title {
+    font-size: var(--font-size-lg);
+  }
+}
+
+/* Dark mode - future enhancement */
+/* @media (prefers-color-scheme: dark) { } */
+
+/* Touch-friendly: ensure all interactive elements meet 44x44 minimum */
+@media (pointer: coarse) {
+  .option-btn {
+    min-height: 48px;
+    padding: var(--space-md);
+  }
+
+  .btn {
+    min-height: 48px;
+  }
+
+  .nav-item {
+    min-height: var(--nav-height);
+  }
+}
+
+/* Print - hide nav, show content only */
+@media print {
+  .bottom-nav,
+  .app-header {
+    display: none;
+  }
+
+  .app-content {
+    padding: 0;
+    padding-bottom: 0;
+  }
+}

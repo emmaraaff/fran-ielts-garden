@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none">
+  <!-- Soil mound -->
+  <ellipse cx="32" cy="72" rx="24" ry="6" fill="#8b6b5a"/>
+  <ellipse cx="32" cy="70" rx="22" ry="5" fill="#5c3d2e"/>
+  <!-- Stem -->
+  <path d="M 32 68 Q 31 58 32 48" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Two small leaves -->
+  <path d="M 32 52 Q 24 48 22 42" stroke="#4a7c59" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 30 50 Q 23 47 22 42" fill="#7ab68a" stroke="none"/>
+  <path d="M 32 52 Q 40 48 42 42" stroke="#4a7c59" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 34 50 Q 41 47 42 42" fill="#7ab68a" stroke="none"/>
+  <!-- Leaf shapes -->
+  <ellipse cx="25" cy="46" rx="5" ry="3" fill="#7ab68a" transform="rotate(-30 25 46)"/>
+  <ellipse cx="39" cy="46" rx="5" ry="3" fill="#7ab68a" transform="rotate(30 39 46)"/>
+</svg>

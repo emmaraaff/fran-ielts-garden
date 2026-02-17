@@ -1,0 +1,115 @@
+/* === Fran's IELTS Garden - Animations === */
+
+@keyframes gentle-sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes pulse-record {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(155, 114, 176, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(155, 114, 176, 0); }
+}
+
+@keyframes badge-pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes grow-in {
+  0% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+  100% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes wilt {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+@keyframes water-drop {
+  0% { transform: translateY(-10px); opacity: 1; }
+  100% { transform: translateY(10px); opacity: 0; }
+}
+
+@keyframes xp-float {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-30px); opacity: 0; }
+}
+
+/* Plant growth transitions */
+.plant-svg {
+  transition: all 0.5s ease;
+}
+
+.plant-svg--wilting {
+  filter: saturate(0.5) brightness(0.9);
+  animation: wilt 3s ease-in-out infinite;
+}
+
+.plant-svg--healthy {
+  filter: saturate(1) brightness(1);
+}
+
+/* Fade transitions for view changes */
+.view-enter {
+  animation: fade-in 0.3s ease;
+}
+
+.slide-enter {
+  animation: slide-up 0.3s ease;
+}
+
+/* XP earned floating text */
+.xp-float {
+  animation: xp-float 1.5s ease-out forwards;
+  pointer-events: none;
+  position: absolute;
+  font-weight: 700;
+  color: var(--earth);
+  font-size: var(--font-size-lg);
+}
+
+/* Streak fire animation */
+.streak-fire {
+  animation: gentle-sway 1s ease-in-out infinite;
+  display: inline-block;
+}
+
+/* Toast notification */
+.toast {
+  position: fixed;
+  bottom: calc(var(--nav-height) + var(--safe-area-bottom) + var(--space-md));
+  left: var(--space-md);
+  right: var(--space-md);
+  padding: var(--space-md);
+  background: var(--soil);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: var(--font-size-sm);
+  z-index: 150;
+  animation: slide-up 0.3s ease;
+}
+
+.toast--success { background: var(--green-primary); }
+.toast--info { background: var(--water); }
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

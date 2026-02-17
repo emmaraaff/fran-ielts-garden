@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none">
+  <!-- Soil mound -->
+  <ellipse cx="32" cy="72" rx="24" ry="6" fill="#8b6b5a"/>
+  <ellipse cx="32" cy="70" rx="22" ry="5" fill="#5c3d2e"/>
+  <!-- Stem -->
+  <path d="M 32 68 Q 30 48 32 24" stroke="#4a7c59" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Lower leaves -->
+  <ellipse cx="20" cy="58" rx="9" ry="4" fill="#7ab68a" transform="rotate(-25 20 58)"/>
+  <ellipse cx="44" cy="58" rx="9" ry="4" fill="#7ab68a" transform="rotate(25 44 58)"/>
+  <!-- Mid leaves -->
+  <ellipse cx="22" cy="44" rx="8" ry="3.5" fill="#4a7c59" transform="rotate(-20 22 44)"/>
+  <ellipse cx="42" cy="44" rx="8" ry="3.5" fill="#4a7c59" transform="rotate(20 42 44)"/>
+  <!-- Upper leaves -->
+  <ellipse cx="25" cy="34" rx="6" ry="3" fill="#4a7c59" transform="rotate(-15 25 34)"/>
+  <ellipse cx="39" cy="34" rx="6" ry="3" fill="#4a7c59" transform="rotate(15 39 34)"/>
+  <!-- Flower bud opening -->
+  <circle cx="32" cy="18" r="7" fill="#d4829c" opacity="0.8"/>
+  <circle cx="32" cy="18" r="4" fill="#f0a050"/>
+  <!-- Petals starting to open -->
+  <ellipse cx="26" cy="16" rx="4" ry="3" fill="#d4829c" transform="rotate(-30 26 16)"/>
+  <ellipse cx="38" cy="16" rx="4" ry="3" fill="#d4829c" transform="rotate(30 38 16)"/>
+  <ellipse cx="32" cy="12" rx="3" ry="4" fill="#d4829c"/>
+</svg>

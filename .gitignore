@@ -1,0 +1,9 @@
+node_modules/
+target/
+.shadow-cljs/
+.nrepl-port
+.cpcache/
+*.log
+# Dev build artifacts (release main.js IS committed)
+public/js/cljs-runtime/
+public/js/manifest.edn
