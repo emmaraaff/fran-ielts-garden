@@ -4,7 +4,7 @@
 
 (def slides
   [{:icon "\uD83C\uDF31"
-    :title "Welcome to IELTS Garden!"
+    :title "Welcome to Fran's IELTS Garden!"
     :desc "Your English skills are seeds waiting to grow. Practice daily and watch your garden bloom!"}
    {:icon "\uD83C\uDF3F"
     :title "Four Skills, Four Plants"

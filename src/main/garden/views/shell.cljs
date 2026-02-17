@@ -18,7 +18,7 @@
         streak @(rf/subscribe [::subs/streak-count])
         level-name @(rf/subscribe [::subs/level-name])]
     [:header.app-header {:role "banner"}
-     [:div.app-header__title "IELTS Garden"]
+     [:div.app-header__title "Fran's IELTS Garden"]
      [:div.app-header__stats
       (when (pos? streak)
         [:div.stat-badge {:aria-label (str streak " day streak")}
